@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Running Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Running Planner</h1>
+<p id="inspired"><i>Inspired by Hal Higdon's online running plans</i></p>
+<br>
+
+<main>
+
+    <label>
+        Insert your Mistral API key:
+        <input id="mistralKey" type="password" placeholder="..."/>
+    </label>
+    <br><br>
+
+    <label>
+        How many kilometers per week you currently run:
+        <input id="currentKm" type="number" value="0" min="0">
+    </label>
+
+    <label>
+        How many kilometers per week you want to reach:
+        <input id="targetKm" type="number" value="30" min="1">
+    </label>
+
+    <label>
+        Days per week you want to run:
+        <input id="daysPerWeek" type="number" value="4" min="1" max="7">
+    </label>
+
+    <label>
+        Duration of the plan (weeks):
+        <input id="planWeeks" type="number" value="8" min="1">
+    </label>
+
+    <button id="generateBtn">Generate Running Plan</button>
+
+    <h2>Output</h2>
+    <div id="outputText"></div>
+
+    <h2>Your Running Plan</h2>
+    <pre id="runningPlan"></pre>
+
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>

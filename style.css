@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+label {
+    display: block;
+    margin-bottom: 15px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 20px 0;
+}
+
+#runningPlan, #outputText {
+    padding: 10px;
+    background: rgb(241, 241, 241);
+    white-space: pre-wrap;
+}
+
+h1 {
+    text-align: center;
+}
+
+#inspired {
+    text-align: center;
+    margin-top: -2rem;
+}
